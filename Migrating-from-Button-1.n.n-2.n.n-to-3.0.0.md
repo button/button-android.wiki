@@ -1,4 +1,4 @@
-##Preparing a Button for display
+###Preparing a Button for display
 
 In the Button Android SDK v3.0.0, there are a few changes which mean you’ll have to modify the code you use to prepare and display a Button.
 
@@ -19,6 +19,6 @@ context.setUserLocation(new Location("Button HQ", 40.7382752, -73.9822849));
 dropin.prepareForDisplay(context);
 ```
 
-Determining availability (Android)
+###Determining availability (Android)
 The method to determine Button availability changed both name and parameter type as part of the new structured context.
 What used to be `Button.willDisplayPromotion(String, PlacementContext, ButtonDropin.Listener)` is now `Button.willDisplayButton(String, ButtonContext, ButtonDropin.Listener)`.
