@@ -1,4 +1,3 @@
-## Updating from version 1.n.n or 2.n.n to 3.0.0
 In the Button Android SDK v3.0.0, there are a few changes which mean you’ll have to modify the code you use to prepare and display a Button.
 
 The way that you pass context to a Button has changed to a more structured, well-defined context taxonomy. 
