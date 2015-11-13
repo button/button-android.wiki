@@ -22,3 +22,16 @@ dropin.prepareForDisplay(context);
 ###Determining availability (Android)
 The method to determine Button availability changed both name and parameter type as part of the new structured context.
 What used to be `Button.willDisplayPromotion(String, PlacementContext, ButtonDropin.Listener)` is now `Button.willDisplayButton(String, ButtonContext, ButtonDropin.Listener)`.
+
+Example usage:
+```java
+final ButtonContext context = ButtonContext.withSubjectLocation(new Location("Feast", 40.732561,-73.988068));
+context.setUserLocation(new Location("Button HQ", 40.7382752, -73.9822849));
+       
+Button.getButton(this).willDisplayButton("my-button-id", context, new ButtonDropin.Listener() {
+     @Override
+     public void onPrepared(boolean willDisplay) {
+          Log.d("Button", "Will display button for context: " + willDisplay);
+     }
+});
+```
