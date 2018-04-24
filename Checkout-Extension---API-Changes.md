@@ -3,24 +3,24 @@ As part of the move from a single to multiple cards, we’ve made a few small br
 |          |                                       |
 | -------- | ------------------------------------------- | 
 | **From** | `checkout.setActiveCard(card)`              | 
-| **To**   | `checkout.cardList().insert(card, 0)`   | 
+| **To**   | `checkout.getCardList().insert(card, 0)`   | 
 
 |          |                                    | 
 | -------- | ------------------------------------------- | 
 | **From** | `checkout.setActiveCard(null)`               | 
-| **To**   | `checkout.cardList().removeCard(key)` | 
+| **To**   | `checkout.getCardList().removeCard(key)` | 
 
 *Note:  A* `*key*` *is a unique identifier for a card that can be any comparable object (e.g. a string)*
 
 |          |                                     | 
 | -------- | ------------------------------------------- | 
 | **From** | `checkout.showActiveCard()`                 | 
-| **To**   | `checkout.cardList().showTopCard()`         | 
+| **To**   | `checkout.getCardList().showTopCard()`         | 
 
 |          |                                      | 
 | -------- | ------------------------------------------- | 
 | **From** | `checkout.hideActiveCard()`                 | 
-| **To**   | `checkout.cardList().hideTopCard()`         | 
+| **To**   | `checkout.getCardList().hideTopCard()`         | 
 
 
 
